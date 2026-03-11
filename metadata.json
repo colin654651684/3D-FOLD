@@ -1,0 +1,5 @@
+{
+  "name": "3D Unfolder",
+  "description": "A 3D geometry tool to visualize and unfold 3D shapes into 2D nets.",
+  "requestFramePermissions": []
+}
